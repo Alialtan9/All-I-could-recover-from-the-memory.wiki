@@ -1,5 +1,3 @@
-Welcome to the All-I-could-recover-from-the-memory wiki!
-
 """
 
 File: project.py
